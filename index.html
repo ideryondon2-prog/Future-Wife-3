@@ -1,0 +1,1098 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Чамд зориулсан бяцхан ертөнц ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Nunito:wght@300;400;600;700;800&display=swap');
+
+:root {
+  --pink: #ffc6df;
+  --purple: #c6a8ff;
+  --white: #fff5fc;
+  --dark: #100e27;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--dark);
+  color: var(--white);
+  font-family: 'Nunito', sans-serif;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.space {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse at 20% 20%, #3b225a 0%, transparent 45%),
+    radial-gradient(ellipse at 80% 70%, #39214e 0%, transparent 45%),
+    linear-gradient(135deg, #100e27, #211532, #100e27);
+}
+
+#stars {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 3s infinite ease-in-out alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .15; transform: scale(.7); }
+  to { opacity: 1; transform: scale(1.3); }
+}
+
+.moon {
+  position: absolute;
+  top: 80px;
+  right: 12%;
+  font-size: 75px;
+  filter: drop-shadow(0 0 30px #f5c7ff);
+  animation: float 5s infinite ease-in-out;
+}
+
+@keyframes float {
+  50% { transform: translateY(-15px); }
+}
+
+/* GENERAL */
+
+section {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.container {
+  width: min(950px, 100%);
+  margin: auto;
+}
+
+h1, h2, h3 {
+  font-family: 'Comfortaa', sans-serif;
+}
+
+.gradient {
+  background: linear-gradient(90deg, #ffc6df, #d9b8ff, #fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  color: #d7c8e9;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.btn {
+  border: none;
+  padding: 15px 28px;
+  border-radius: 50px;
+  background: linear-gradient(120deg, #ffc6df, #c6a8ff);
+  color: #291a36;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .3s;
+  box-shadow: 0 0 25px #dba7ff40;
+}
+
+.btn:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 0 35px #dba7ff90;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  position: relative;
+}
+
+.hero-heart {
+  font-size: 60px;
+  margin-bottom: 25px;
+  animation: heartbeat 1.8s infinite;
+  filter: drop-shadow(0 0 20px #ff8acb);
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.2); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.15); }
+}
+
+.hero h1 {
+  font-size: clamp(30px, 6vw, 58px);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.hero .subtitle {
+  max-width: 550px;
+  margin-bottom: 35px;
+}
+
+.scroll {
+  position: absolute;
+  bottom: 25px;
+  color: #cbb9dc;
+  font-size: 13px;
+  animation: float 2s infinite;
+}
+
+/* SECTION TITLES */
+
+.section-title {
+  font-size: clamp(25px, 4vw, 38px);
+  margin-bottom: 18px;
+}
+
+.section-desc {
+  margin-bottom: 40px;
+}
+
+/* LETTER */
+
+.letter-card {
+  max-width: 650px;
+  margin: auto;
+  padding: 35px 25px;
+  background: #ffffff0b;
+  border: 1px solid #ffffff25;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 60px #00000025;
+}
+
+.envelope {
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.letter-content {
+  display: none;
+  text-align: left;
+  line-height: 2;
+  color: #f6e9f8;
+  margin-top: 25px;
+  white-space: pre-line;
+}
+
+.letter-content.show {
+  display: block;
+  animation: appear .8s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* REASONS */
+
+.reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.reason {
+  min-height: 145px;
+  padding: 25px 15px;
+  border: 1px solid #ffffff20;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #ffffff12, #ffffff05);
+  cursor: pointer;
+  transition: .3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reason:hover {
+  transform: translateY(-7px);
+  background: #ffffff17;
+  border-color: #ffc6df90;
+}
+
+.reason .emoji {
+  font-size: 30px;
+}
+
+.reason p {
+  font-size: 14px;
+  color: #f7dced;
+}
+
+/* MEMORIES */
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.memory {
+  min-height: 230px;
+  border-radius: 22px;
+  overflow: hidden;
+  position: relative;
+  background: #ffffff10;
+  border: 1px solid #ffffff25;
+}
+
+.memory img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  transition: .5s;
+}
+
+.memory:hover img {
+  transform: scale(1.08);
+}
+
+.memory p {
+  padding: 15px;
+  color: #ffe5f4;
+}
+
+/* MESSAGE */
+
+.final-card {
+  max-width: 700px;
+  margin: auto;
+  padding: 45px 25px;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #b98cc82b, #f5a8d31a);
+  border: 1px solid #ffffff30;
+  box-shadow: 0 0 70px #dba7ff20;
+}
+
+.final-card h2 {
+  margin-bottom: 25px;
+}
+
+.final-card p {
+  color: #f8e8f7;
+  line-height: 2.1;
+  margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  color: #c9b8d9;
+  font-size: 13px;
+  border-top: 1px solid #ffffff15;
+}
+
+/* MODAL */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: #080617dd;
+  backdrop-filter: blur(10px);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal-box {
+  max-width: 400px;
+  width: 100%;
+  padding: 35px 25px;
+  background: linear-gradient(145deg, #39234f, #1c1837);
+  border: 1px solid #ffffff30;
+  border-radius: 25px;
+  text-align: center;
+  animation: appear .4s ease;
+}
+
+.modal-box h3 {
+  color: #ffc6df;
+  margin-bottom: 18px;
+}
+
+.modal-box p {
+  line-height: 1.9;
+  color: #f8eaf7;
+  margin-bottom: 25px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 650px) {
+  .reason-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .memory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .moon {
+    font-size: 50px;
+    top: 35px;
+    right: 8%;
+  }
+
+  section {
+    padding: 75px 18px;
+  }
+}
+
+
+/* INSTAGRAM STYLE GALLERY */
+
+.gallery-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 750px;
+  margin: 0 auto 25px;
+  padding: 15px 18px;
+  background: #ffffff0b;
+  border: 1px solid #ffffff20;
+  border-radius: 18px;
+}
+
+.gallery-profile {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-align: left;
+}
+
+.profile-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#ffc6df,#c6a8ff);
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  box-shadow: 0 0 20px #ffc6df55;
+}
+
+.gallery-profile h3 {
+  font-size: 15px;
+  color: #ffe1f1;
+}
+
+.gallery-profile p {
+  font-size: 12px;
+  color: #bfaed2;
+  margin-top: 4px;
+}
+
+.gallery-tag {
+  font-size: 12px;
+  color: #ffc6df;
+}
+
+/* GRID */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  max-width: 750px;
+  margin: auto;
+}
+
+.gallery-item {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  cursor: pointer;
+  background: #30223e;
+  border-radius: 8px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s ease, opacity .3s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.09);
+  opacity: .8;
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #100e2740;
+  opacity: 0;
+  transition: .3s;
+  font-size: 28px;
+  pointer-events: none;
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #080612f5;
+  backdrop-filter: blur(15px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 65px;
+}
+
+.lightbox.active {
+  display: flex;
+  animation: appear .3s ease;
+}
+
+.lightbox-content {
+  width: min(750px, 100%);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 68vh;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 0 50px #dba7ff25;
+}
+
+.lightbox-info {
+  text-align: center;
+  padding: 18px 10px 0;
+}
+
+.lightbox-counter {
+  color: #ffc6df;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.lightbox-info p {
+  color: white;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.lightbox-info span {
+  font-size: 12px;
+  color: #bca9cf;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 42px;
+  cursor: pointer;
+}
+
+.lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #ffffff35;
+  background: #ffffff12;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.lightbox-arrow:hover {
+  background: #d7a5e8;
+  color: #24152f;
+}
+
+.lightbox-arrow.prev {
+  left: 20px;
+}
+
+.lightbox-arrow.next {
+  right: 20px;
+}
+
+@media(max-width:600px) {
+  .gallery-grid {
+    gap: 3px;
+  }
+
+  .gallery-item {
+    border-radius: 4px;
+  }
+
+  .gallery-header {
+    padding: 12px;
+  }
+
+  .gallery-tag {
+    display: none;
+  }
+
+  .lightbox {
+    padding: 50px 12px;
+  }
+
+  .lightbox-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+    top: auto;
+    bottom: 25px;
+    transform: none;
+  }
+
+  .lightbox-arrow.prev {
+    left: 25px;
+  }
+
+  .lightbox-arrow.next {
+    right: 25px;
+  }
+
+  .lightbox-content img {
+    max-height: 65vh;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="space"></div>
+<div id="stars"></div>
+<div class="moon">🌙</div>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="hero-heart">💗</div>
+
+  <h1 class="gradient">
+    Сайнооо👋<br>
+    Хөөрхөн зулзага минь, чамд зориулсан бяцхан ертөнцөд тавтай морил!
+  </h1>
+
+  <p class="subtitle">
+    Чамд зориулсан бяцхан ертөнц.<br>
+    Энд байгаа бүх зүйл зөвхөн чамд зориулагдсан.
+  </p>
+
+  <button class="btn" onclick="goTo('letter')">
+    Миний ертөнцөд тавтай морил ♡
+  </button>
+
+  <div class="scroll">Доош гүйлгээрэй ↓</div>
+</section>
+
+<!-- LETTER -->
+
+<section id="letter">
+  <div class="container">
+
+    <h2 class="section-title gradient">
+      Чамд бичсэн захидал 💌
+    </h2>
+
+    <p class="subtitle section-desc">
+      Зүрх сэтгэлээсээ бичсэн хэдэн үг...
+    </p>
+
+    <div class="letter-card">
+      <div class="envelope">💌</div>
+
+      <h3>Хөөрхөн зулзагаа</h3>
+
+      <p class="subtitle">
+        Чамд хэлэхийг хүссэн зүйл надад олон бий.
+      </p>
+
+      <br>
+
+      <button class="btn" onclick="toggleLetter()">
+        Захидлыг нээх ❤️
+      </button>
+
+      <div class="letter-content" id="letterContent">
+Миний хайр аа,
+
+Чамтай учирсан нь миний амьдралын хамгийн
+сайхан зүйлсийн нэг.
+
+Чамайг инээхийг харах, чамтай ярилцах,
+заримдаа зүгээр л чиний тухай бодох хүртэл
+надад аз жаргал өгдөг.
+
+Би чамайг үргэлж инээлгэж, баярлуулж,
+хажууд чинь байж чадахыг хүсдэг.
+
+Чи миний хувьд зүгээр нэг хүн биш.
+Чи бол миний хайр, миний аз жаргал,
+миний амьдралын хамгийн нандин хэсэг.
+
+Чамдаа хайртай шүү❤️
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- REASONS -->
+
+<section id="reasons">
+  <div class="container">
+
+    <h2 class="section-title gradient">
+      Чамд хайртай 12 шалтгаан ❤️
+    </h2>
+
+    <p class="subtitle section-desc">
+      Нэг нэгээр нь дарж уншаарай, миний хайр.
+    </p>
+
+    <div class="reason-grid" id="reasonGrid"></div>
+
+  </div>
+</section>
+
+<!-- MEMORIES -->
+
+
+<!-- INSTAGRAM STYLE GALLERY -->
+
+<section id="memories">
+  <div class="container">
+
+    <h2 class="section-title gradient">
+      Бидний бяцхан дурсамж 📸
+    </h2>
+
+    <p class="subtitle section-desc">
+      Чамтай өнгөрүүлсэн мөч бүр миний хувьд нандин.
+      Зургууд дээр дараад томоор үзээрэй ❤️
+    </p>
+
+    <div class="gallery-header">
+      <div class="gallery-profile">
+        <div class="profile-avatar">💗</div>
+        <div>
+          <h3>Бидний ертөнц</h3>
+          <p>19 нандин мөч ✨</p>
+        </div>
+      </div>
+      <span class="gallery-tag">♡ Memories</span>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+
+  </div>
+</section>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+
+  <button class="lightbox-close" onclick="closeGallery()">×</button>
+
+  <button class="lightbox-arrow prev"
+    onclick="changeImage(-1)">❮</button>
+
+  <div class="lightbox-content">
+
+    <img id="lightboxImage" src="" alt="Дурсамж">
+
+    <div class="lightbox-info">
+      <div class="lightbox-counter" id="imageCounter"></div>
+      <p id="imageCaption"></p>
+      <span>Зөвхөн бидний дурсамж ❤️</span>
+    </div>
+
+  </div>
+
+  <button class="lightbox-arrow next"
+    onclick="changeImage(1)">❯</button>
+
+</div>
+
+
+<!-- FINAL MESSAGE -->
+
+<section id="final">
+  <div class="container">
+
+    <div class="final-card">
+
+      <div style="font-size:55px;margin-bottom:20px;">
+        💗
+      </div>
+
+      <h2 class="gradient">
+        Эцэст нь чамд хэлэхэд...
+      </h2>
+
+      <p>
+        Миний амьдралд чи байгаад баярлалаа.
+        Чи үргэлж төгс байх албагүй.
+        Чи зүгээр л өөрөөрөө байхад хангалттай.
+      </p>
+
+      <p>
+        Би чамайг зөвхөн аз жаргалтай үед чинь биш,
+        гунигтай, ядарсан, хэцүү үед чинь ч хайрлана.
+      </p>
+      <br>
+
+      <button class="btn" onclick="showFinal()">
+        Дахиад нэг зүйл байна... 💌
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Зөвхөн чамд зориулж бүтээв ❤️</p>
+  <p style="margin-top:10px;">Миний зүрхний эзэнд ♡</p>
+</footer>
+
+<!-- POPUP -->
+
+<div class="modal" id="modal" onclick="closeModal(event)">
+  <div class="modal-box">
+    <h3 id="modalTitle">Миний хайр ❤️</h3>
+    <p id="modalText"></p>
+    <button class="btn" onclick="closeModal()">Хаах ♡</button>
+  </div>
+</div>
+
+<script>
+
+// STARS
+
+const stars = document.getElementById("stars");
+
+for (let i = 0; i < 110; i++) {
+  const star = document.createElement("div");
+  star.className = "star";
+
+  const size = Math.random() * 3 + 1;
+
+  star.style.width = size + "px";
+  star.style.height = size + "px";
+  star.style.left = Math.random() * 100 + "%";
+  star.style.top = Math.random() * 100 + "%";
+  star.style.animationDelay = Math.random() * 3 + "s";
+  star.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+  stars.appendChild(star);
+}
+
+// SCROLL
+
+function goTo(id) {
+  document.getElementById(id).scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+// LETTER
+
+function toggleLetter() {
+  const letter = document.getElementById("letterContent");
+  letter.classList.toggle("show");
+
+  const button = document.querySelector(".letter-card .btn");
+
+  button.textContent = letter.classList.contains("show")
+    ? "Захидлыг хаах ♡"
+    : "Захидлыг нээх ❤️";
+}
+
+// REASONS
+
+const reasons = [
+  "Чи инээхээрээ үнэхээр хөөрхөн болдог.",
+  "Чиний дуу хоолой надад тайвшрал өгдөг.",
+  "Чамтай ярилцахаар цаг хугацаа хурдан өнгөрдөг.",
+  "Чиний жижигхэн үйлдэл хүртэл надад үнэ цэнтэй.",
+  "Чи миний өдрийг гэрэлтүүлдэг.",
+  "Чамтай хамт ирээдүйгээ төсөөлөх дуртай.",
+  "Чи миний хамгийн дотно хүн.",
+  "Чамайг баярлуулах надад аз жаргал өгдөг.",
+  "Чи өөрийнхөөрөө байхдаа хамгийн үзэсгэлэнтэй.",
+  "Чиний тухай бодох бүрд  би инээмсэглэдэг.",
+  "Чамтай хамт байхдаа би өөрөөрөө байж чаддаг.",
+  "Зүгээр л чи учраас би чамд хайртай."
+];
+
+const grid = document.getElementById("reasonGrid");
+
+reasons.forEach((reason, index) => {
+
+  const card = document.createElement("div");
+  card.className = "reason";
+
+  card.innerHTML = `
+    <div class="emoji">💗</div>
+    <p>${index + 1}-р шалтгаан</p>
+  `;
+
+  card.onclick = () => {
+    openModal("Миний хайр ❤️", reason);
+  };
+
+  grid.appendChild(card);
+});
+
+// MODAL
+
+function openModal(title, message) {
+  document.getElementById("modalTitle").textContent = title;
+  document.getElementById("modalText").textContent = message;
+  document.getElementById("modal").classList.add("active");
+}
+
+function closeModal(event) {
+  if (!event || event.target.id === "modal") {
+    document.getElementById("modal").classList.remove("active");
+  }
+}
+
+// FINAL
+
+function showFinal() {
+  openModal(
+    "Миний зулзагаа ❤️",
+    "Үргэлж надтай цуг байгаарай. 💗"
+  );
+}
+
+
+// INSTAGRAM STYLE GALLERY
+
+const galleryPhotos = [
+  { src: "1784644676223.png", caption: "Миний хамгийн дуртай мөч ❤️" },
+  { src: "IMG_0600.jpeg", caption: "Миний зулзага 🐱" },
+  { src: "IMG_20260719_211444_881.jpg", caption: "Миний аз жаргал ☀️" },
+  { src: "IMG_20260719_211451_336.jpg", caption: "Миний эхнэр 💍" },
+  { src: "IMG_20260724_161612_652.jpg", caption: "Миний хамгийн нандин хүн 💗" },
+  { src: "IMG_20260729_013109_978.jpg", caption: "Чиний инээмсэглэл 🌷" },
+  { src: "IMG_20260729_013130_094.jpg", caption: "Миний хөөрхөн охин 🥺" },
+  { src: "IMG_20260929_173201_400.jpg", caption: "Үргэлж дурсагдах мөч ✨" },
+  { src: "IMG_20261003_165217_055.jpg", caption: "Миний хамгийн том аз жаргал" },
+  { src: "IMG_20261010_163415_793.jpg", caption: "Чамтай хамт ❤️" },
+  { src: "IMG_20261010_163914_053.jpg", caption: "Миний амьдралын гэрэл ☀️" },
+  { src: "IMG_20261013_182450_932.jpg", caption: "Хайртай хүн минь 💕" },
+  { src: "IMG_20261013_182506_051.jpg", caption: "Бидний бяцхан ертөнц 🌙" },
+  { src: "IMG_20261015_150802_797.jpg", caption: "Чамайгаа хайрладаг шүү" },
+  { src: "IMG_20261015_171925_200.jpg", caption: "Дахин дахин хармаар мөч 🥹" },
+  { src: "IMG_20261031_194457_012.jpg", caption: "Миний хамгийн гоё дурсамж" },
+  { src: "IMG_20261102_215053_367.jpg", caption: "Миний хайр 💗" },
+  { src: "IMG_20261102_215053_436.jpg", caption: "Хамтдаа бүтээх ирээдүй" },
+  { src: "IMG_20261110_214620_388.jpg", caption: "Үргэлж миний зүрхэнд ❤️" }
+];
+
+const galleryGrid = document.getElementById("galleryGrid");
+
+let currentImage = 0;
+
+// CREATE GALLERY
+
+galleryPhotos.forEach((photo, index) => {
+
+  const item = document.createElement("div");
+  item.className = "gallery-item";
+
+  const img = document.createElement("img");
+  img.src = photo.src;
+  img.alt = photo.caption;
+  img.loading = "lazy";
+
+  const overlay = document.createElement("div");
+  overlay.className = "gallery-overlay";
+  overlay.textContent = "♡";
+
+  item.appendChild(img);
+  item.appendChild(overlay);
+
+  item.addEventListener("click", () => {
+    openGallery(index);
+  });
+
+  galleryGrid.appendChild(item);
+});
+
+// OPEN IMAGE
+
+function openGallery(index) {
+
+  currentImage = index;
+
+  const lightbox = document.getElementById("lightbox");
+
+  lightbox.classList.add("active");
+
+  document.body.style.overflow = "hidden";
+
+  updateGallery();
+}
+
+// UPDATE IMAGE
+
+function updateGallery() {
+
+  const photo = galleryPhotos[currentImage];
+
+  document.getElementById("lightboxImage").src = photo.src;
+
+  document.getElementById("imageCaption").textContent =
+    photo.caption;
+
+  document.getElementById("imageCounter").textContent =
+    `${currentImage + 1} / ${galleryPhotos.length}`;
+}
+
+// NEXT / PREVIOUS
+
+function changeImage(direction) {
+
+  currentImage += direction;
+
+  if (currentImage >= galleryPhotos.length) {
+    currentImage = 0;
+  }
+
+  if (currentImage < 0) {
+    currentImage = galleryPhotos.length - 1;
+  }
+
+  updateGallery();
+}
+
+// CLOSE
+
+function closeGallery() {
+
+  document.getElementById("lightbox").classList.remove("active");
+
+  document.body.style.overflow = "";
+}
+
+// KEYBOARD CONTROLS
+
+document.addEventListener("keydown", (e) => {
+
+  const lightbox = document.getElementById("lightbox");
+
+  if (!lightbox.classList.contains("active")) return;
+
+  if (e.key === "ArrowRight") {
+    changeImage(1);
+  }
+
+  if (e.key === "ArrowLeft") {
+    changeImage(-1);
+  }
+
+  if (e.key === "Escape") {
+    closeGallery();
+  }
+
+});
+
+// MOBILE SWIPE
+
+let touchStartX = 0;
+
+const lightbox = document.getElementById("lightbox");
+
+lightbox.addEventListener("touchstart", (e) => {
+  touchStartX = e.changedTouches[0].screenX;
+}, { passive: true });
+
+lightbox.addEventListener("touchend", (e) => {
+
+  const touchEndX = e.changedTouches[0].screenX;
+  const difference = touchEndX - touchStartX;
+
+  if (Math.abs(difference) < 50) return;
+
+  if (difference < 0) {
+    changeImage(1);
+  } else {
+    changeImage(-1);
+  }
+
+}, { passive: true });
+
+
+</script>
+
+</body>
+</html>
